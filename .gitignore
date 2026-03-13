@@ -5,3 +5,6 @@
 *.xml
 venv/
 results/
+build/
+dist/
+checkpoints/
