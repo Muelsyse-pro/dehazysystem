@@ -16,7 +16,7 @@ from models.restoration import DiffusiveRestoration
 
 
 # ==========================================
-# 1. 辅助配置类 (与 GUI 一致)
+#辅助配置类 (与 GUI 一致)
 # ==========================================
 class Args:
     def __init__(self):
@@ -39,7 +39,7 @@ def dict2namespace(config):
 
 
 # ==========================================
-# 2. 初始化 FastAPI 与全局模型
+#初始化 FastAPI 与全局模型
 # ==========================================
 app = FastAPI(
     title="图像去雾云端接口平台",
@@ -106,7 +106,7 @@ async def load_model_on_startup():
 
 
 # ==========================================
-# 3. 酷炫的中文 Web 指引页面 (主页)
+# Web 指引页面 (主页)
 # ==========================================
 @app.get("/", response_class=HTMLResponse, summary="系统主页与操作指引", tags=["平台指引"])
 async def root_page():
@@ -253,7 +253,7 @@ async def root_page():
 
 
 # ==========================================
-# 4. 定义去雾核心 API 接口
+# 定义去雾核心 API 接口
 # ==========================================
 @app.post("/api/v1/dehaze", summary="核心算法：执行物理图像去雾", tags=["核心算法"])
 async def dehaze_image(
