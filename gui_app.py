@@ -23,7 +23,7 @@ except ImportError:
 import sqlite3
 import hashlib
 
-# ==========================================
+
 
 # ==========================================
 # 1. 环境与路径配置
@@ -44,7 +44,7 @@ except ImportError:
     print("请先安装 PyQt5: pip install PyQt5")
     sys.exit(1)
 
-# 尝试导入模型
+# 导入模型
 try:
     from models.ddm import DenoisingDiffusion
     from models.restoration import DiffusiveRestoration
@@ -1268,7 +1268,7 @@ class DehazeApp(QMainWindow):
         self.btn_cancel_batch.setMinimumHeight(40)
         self.btn_cancel_batch.setEnabled(False)
         self.btn_cancel_batch.setToolTip(
-            "发送中止指令。系统将在完成当前正在处理的最后一张图片后，优雅地终止后续排队任务。")
+            "发送中止指令。系统将在完成当前正在处理的最后一张图片后，终止后续排队任务。")
 
         btn_bar.addWidget(self.btn_add_batch)
         btn_bar.addWidget(self.btn_add_folder)
